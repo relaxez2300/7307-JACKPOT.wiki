@@ -2,9 +2,7 @@
 
 ## Purpose:  
 
-This document will serve as guidelines for how decisions will be made within the systems engineering group of FRC Team 2637 -
-***
- Phantom Catz.  This process will directly affect the build team, electronics team, and the programming team.  Others are welcome to use this document as guidelines for their own decision-making process but must first ask permission before copying any elements.
+This document will serve as guidelines for how decisions will be made within the systems engineering group of FRC Team 2637 - Phantom Catz.  This process will directly affect the build team, electronics team, and the programming team.  Others are welcome to use this document as guidelines for their own decision-making process but must first ask permission before copying any elements.
 
 
 ### 6 Steps to Decisions
