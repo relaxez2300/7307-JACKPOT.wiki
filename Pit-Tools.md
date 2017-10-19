@@ -12,3 +12,19 @@
 | Build | Hacksaw | 1 | [Amazon](https://www.amazon.com/KC-PROFESSIONAL-92149-Adjustable-Hacksaw/dp/B00BMW0GUO/ref=sr_1_9?s=hi&ie=UTF8&qid=1508374396&sr=1-9&keywords=hacksaw)|
 | Build | Gun Clamp | 4 | [Amazon](https://www.amazon.com/IRWIN-QUICK-GRIP-1964758-One-Handed-Clamp/dp/B001DSY4QO/ref=sr_1_3?s=hi&ie=UTF8&qid=1508374591&sr=1-3&keywords=ratchet+bar+clamp)|
 | Build | Scissors | 2 | [Amazon](https://www.amazon.com/Westcott-Straight-Titanium-Bonded-Scissors/dp/B000P0LNRE/ref=sr_1_1?s=hi&ie=UTF8&qid=1508374739&sr=1-1&keywords=scissors)|
+| Build | Pliers | 2 | [Anazon](https://www.amazon.com/TEKTON-34202-6-Inch-Long-Pliers/dp/B00YQ7RDQM/ref=sr_1_7?s=hi&ie=UTF8&qid=1508426302&sr=1-7&keywords=6%22+pliers)|
+| - | - | - | - |
+|Programming|2goPC | 2 | |
+|Programming|Inspiron Notebooks | 2 | |
+|Programming|Asus Laptops|3| | 
+|Programming|USB->E-Net Dongle|2| |
+|Programming|5 ft USB A->B Cable|1| |
+|Programming|5 ft E-Net Cable|1| |
+|Programming|25 ft USB A->B Cable|1| |
+|Programming|25 ft E-Net Cable|1| |
+| - | - | - | - |
+|Drive|X-Box Controllers|2| |
+|Drive|Logitech Extreme 3-D Pro|2| |
+|Drive|Strategy Boards|2| |
+
+
